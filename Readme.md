@@ -1,7 +1,7 @@
 # Freelance
 
 ## Live Demo
-
+https://farahnaz-dev.github.io/Freelance-invoice-app/
 
 ## Features
 - Client CRUD system
